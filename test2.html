@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jscript started</title>
+    <link rel="stylesheet" href="js_style.css">
+</head>
+<body>
+
+
+    <!-- Scripts -->
+     <script>
+        main();
+        console.log("---------------------");
+        // function main()
+        // {
+        //     console.log("Main starts");
+        //     let a=m1();
+        //     console.log(a*2)
+        //     console.log("main ends")
+        // }
+        // function m1()
+        // {
+        //     console.log("m1 starts");
+        //     console.log("m1 ends");
+        //     let n=n*2;
+        //     console.log(n);
+        //     return n;
+        // }
+
+
+        console.log("---------------------");
+        // function main()
+        // {
+        //     console.log("main starts");
+        //     m1(1,2);
+        //     console.log("main ends")
+        // }
+        // function m1(a,b)
+        // {
+        //     console.log("m1 is executing");
+        // }
+
+        console.log("----------------")
+        // function main()
+        // {
+        //     let i=0;
+        //     let j=0;
+        //     j=m1(++i)+m1(i++)
+        //     console.log(i,j)
+        // }
+        // function m1(n){
+        //     return n++;
+        // }
+
+        console.log("----------------")
+        function main()
+        {
+            let n=10;
+            m1(n);
+            m1(++n);
+            m1(n++);
+            console.log(n);
+        }
+
+        function m1(n)
+        {
+            n=n++*2;
+            console.log(n);
+        }
+
+     </script>
+</body>
+</html>

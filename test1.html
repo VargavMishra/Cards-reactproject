@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center; color: yellowgreen; background-color: cyan;">Operators in JS</h1>
+    <h1 style="text-align: center; color: yellowgreen; background-color: cyan;">Conditional Statements & Loops in JS</h1>
+    <script>
+        function main()
+        {
+            //use of concatnation and string using backticks
+            console.log("===============01-dec-25===================")
+            a=10;
+            n1=1000;
+            n2=1;
+            res=n1+n2;
+            console.log(`a=${a}`);
+            console.log(`addition of two nums is ${n1+n2}`);
+            console.log(`${n1}+${n2}=${res}`);
+
+            //use of backticks
+            console.log("---------------------------");
+            let str=`javascript is
+easy`;
+            console.log(str);
+
+            console.log("---------------------------");
+            c=+1
+            console.log(c)
+
+            console.log("---------------------------");
+            let b=1;
+            b+1;
+            console.log(b); //b=1
+
+            // increment operator examples
+            console.log("---------------------------");
+            let exp1=1;
+            exp1++;
+            console.log(exp1);
+
+            console.log("---------------------------");
+            let exp2=2;
+            console.log(exp2);
+            ++exp2;
+            console.log(exp2);
+
+            console.log("---------------------------");
+            let exp3=1;
+            console.log(exp3);
+            exp3++ + ++exp3 + exp3++
+            console.log(exp3);
+
+            console.log("---------------");
+            let a1=1;
+            let b1=0;
+            b1=a1++;
+            console.log(a1,b1);
+
+            console.log("----------------------");
+            let a2=1;
+            let b2=0;
+            b2=++b2;
+            console.log(a2,b2);
+
+
+            console.log("---------------");
+            exp3a=1;
+            exp3b=exp3a++;
+            console.log(exp3a,exp3b);
+
+            console.log("---------------@@@");
+            exp4a=1;
+            exp4b=0;
+            exp4a=exp4a++ + exp4a;
+            exp4b=--exp4a + exp4a++;
+            // exp4a++;
+            console.log(exp4a++ + exp4b);
+            console.log(`a is ${exp4a} , b is ${exp4b}`);
+
+            console.log("===============02-dec-25===================")
+            //==============02-dec-2025==============
+            console.log("----------------------");
+            exp5a=1;
+            console.log(exp5a++);
+            console.log(exp5a++);
+            console.log(exp5a++);
+
+            console.log("---------------");
+            let n="1";
+            console.log(n,typeof n);
+            n=Number(n);
+            console.log(typeof n);
+
+            console.log("---------------");
+            let hasmoney=1000;
+            if(hasmoney){
+                console.log("Save");
+            }
+            else{
+                console.log("Earn");
+            }
+
+            console.log("---------------");
+            let hasmoney1=null  //(null,NaN,undefined,0,False,"" -Falsy Values) & (Truthy Values- 1,"Non-Empty String"," ")
+            if(hasmoney1){
+                console.log("Save");
+            }
+            else{
+                console.log("Earn");
+            }
+            
+            console.log("---------------");
+            let aa=5;
+            let bb=6;
+            console.log(aa>5);
+            console.log(aa>5 && bb>5);
+            console.log(aa>5 || bb>5);
+            console.log(!(aa>5));
+
+            console.log("---------------");
+            let s1=5;
+            console.log(!s1>5);
+            // result of !s1 -> !5 -> 0 :- 0>5 -> false
+
+            console.log("===============4-dec-25===================")
+
+            let no=4;
+            if(no%2===0)
+            no++;
+            ++no;
+
+            no++;
+            console.log(`the value of number no is `+no);
+
+            console.log("------------------")
+            let light=1;
+            if(light===0)
+            console.log("Red colour")
+            else if(light===1)
+            console.log("Yellow Colour")
+            else
+            console.log("Green Colour")
+            
+            console.log("-----------------------")
+            let color="green"
+            if(color=="green") 
+                console.log("Start")
+            if(color=="yellow") 
+                console.log("get ready")
+            if(color=="red") 
+                console.log("stop")
+
+            console.log("------------------------")
+            switch(color)
+            {
+                case "green": 
+                    {
+                        console.log("Start")
+                        // break;
+                    }
+                case "yellow":
+                    {
+                        console.log("Get Ready")
+                        // break;
+                    }
+                case "red":
+                    {
+                        console.log("Stop")
+                        // break;
+                    }
+                default:
+                    console.log("Invalid input")
+            }
+
+            console.log("--------------------------");
+            let amt=1300;
+            let ramt=amt;
+            if(amt<=100){
+                console.log("User the minimum value is 100")
+                return;
+            }
+            if(amt >= 2000)
+            {
+                let c2000=Math.trunc(amt/2000)
+                console.log(`2000 * ${c2000} = ${2000*c2000}`)
+                amt=amt%2000
+            }
+            if(amt >= 500)
+            {
+                let c500=Math.trunc(amt/500)
+                console.log(`500 * ${c500} = ${500*c500}`)
+                amt=amt%500
+            }
+            if(amt >=200)
+            {
+                let c200=Math.trunc(amt/200)
+                console.log(`200 * ${c200} = ${200*c200}`)
+                amt=amt%200
+            }
+            if(amt >=100)
+            {
+                let c100=Math.trunc(amt/100)
+                console.log(`100 * ${c100} = ${100*c100}`)
+                amt=amt%100
+            }
+            console.log(`Amount is ${ramt}`)
+
+            console.log("-----------------LOOPS--------------------")
+            let i=1;
+            let string="";
+            // while(i<6)
+            // {
+            //     string=string+i+" ";
+            //     i++;
+            // }
+            // console.log(string);
+
+            for(let i=1;i<=5;i++)
+            {
+                if(i<=4)string=string+i+" ";
+                else string=string+i;
+            }
+            console.log(string);
+
+            // wap to find factors of a given number
+
+            console.log("==========05-12-25==========")
+
+            let strt=1;
+            let end=10;
+            for(let i=strt;i<=end;i++)
+            {
+                if(i%1==0)
+                    {
+                        return;
+                    }
+                flag=true;
+                let j=2;
+                for(j=2;j<=i/2;j++)
+                {
+                    if(i%j==0)
+                        {
+                            flag=false;
+                            break;
+                        }
+                }
+                if(flag) console.log("prime")
+                else console.log("not prime")
+
+                
+                console.log("new logic for prime number")
+                let n=7;
+                let c=0;
+                if(n<2)
+                {
+                    console.log(`${n} is not prime`)
+                    return;
+                }
+                for(let i=1;i<n;i++)
+                {
+                    if(n%i==0)
+                        {
+                            console.log(i);
+                            c++;
+                        }
+                }
+            }
+            console.log("count of factors is "+c)
+            if(c==2) console.log("is prime")
+            else console.log("not a prime")
+            
+
+            
+          
+
+        
+
+            
+        }
+        main()
+    </script>
+</body>
+</html>
